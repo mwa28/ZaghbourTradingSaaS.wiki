@@ -4,7 +4,7 @@ _This project is a web design based on Django framework._
 
 * Databases:
 
-> goo.gl/BfWkLW
+> https://goo.gl/BfWkLW
 
 * User Stories:
 
